@@ -1,0 +1,6 @@
+{
+  "name": "Yum-Yum Café & Pastries — Lagos",
+  "description": "Yum-Yum Café & Pastries (YYC) — Café and pastries chain with five outlets across Lagos, Nigeria, plus event space rentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
